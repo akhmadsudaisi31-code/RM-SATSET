@@ -1,0 +1,5 @@
+{
+  "name": "RM SAtSET",
+  "description": "A high-performance, responsive web application for local clinic medical records management. It focuses on new patient registration, existing patient visit logging, and flexible patient data search.",
+  "requestFramePermissions": []
+}
